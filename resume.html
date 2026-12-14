@@ -1,164 +1,9 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
-<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jabez Winston's Resumé</title>
-
-</head>
-
-<body>
-
-<h1>Jabez Winston</h1>
-<a href="mailto:jabezwinston@gmail.com"><tt>jabezwinston@gmail.com</tt></a><br>
-<a href="https://www.linkedin.com/in/jabezwinston/"><tt>linkedin.com/in/jabezwinston/</tt></a><br>
-<a href="https://www.quora.com/profile/Jabez-Winston"><tt>quora.com/profile/Jabez-Winston</tt></a><br>
-<a href="https://github.com/jabezwinston"><tt>github.com/jabezwinston</tt></a><br>
-
-<h2>Summary</h2>
-<ul>
-    <li>Strong conceptual knowledge in variety of domains - <b>embedded software, networking, operating systems, toolchains, build systems, version control</b> with practical exposure.</li>
-    <li>In-depth understanding in relating <b>assembly language, C language, compilers</b> with <b>microprocessor and microcontroller architectures</b>.</li>
-    <li>Good system administration skills (Installation of various OS, choosing right version of software, configuring proxies, networking, scripting, etc.,)</li>
-    <li><b>Big advocate for promoting and using open source software in workplace !</b></li>
-    <li>Expertise : USB firmware, Evaluation board software, Bootloaders, Marketing software for semiconductor chips & ICs etc.,</li>
-</ul>
-
-<h2><a name="experience">Experience</a></h2>
-
-<h3><a name="Logitech">Logitech Engineering and Designs India Private Ltd., Chennai</a></h3>
-
-<ul>
-<li>
-<b>Firmware Engineer II</b><br>
-July 2021 to July 2024
-
-<p><b>Computer Peripherals & Gaming division</b> (Keyboard & Mice)
-    <ul>
-    <b> BLE mouse firmware development for Telink MCU</b><br>
-    <ul>
-        <li>Initial firmware development for BLE mouse using <a href="https://github.com/telink-semi/telink_b80_ble_single_connection_sdk">Telink B80 BLE SDK</a></li>
-            <ul>
-                <li>Add BLE services & characteristics as per Logitech's needs</li>
-                <li>Modified HID report descriptor</li>
-            </ul>
-        <li>Ported the Eclipse C project to use Makefile</li>
-        <li>Added Logitech Bolt dongle support</li>
-        <li>Created a mock Telink SDK to run BLE mouse firmware on PC for easy debugging & testing</li>
-            <ul>
-                <li>Used BLE HCI commands</li>
-                <li>Used a file to simulate flash memory for saving BLE bonding information</li>
-            </ul>
-        <li>Modified firmware to collect HCI logs without use of hardware sniffer</li>
-        <li>Integrated Github actions for automated build and testing (used <a href="https://github.com/google/bumble">bumble</a>)</li>
-    </ul>
-    <br><b> Bluetooth Taskforce Team</b>
-    <ul>
-        <li>Watchout for bugs in Bluetooth firmware of keyboards and mice</li>
-        <li>Check for compatibility with different OS (Windows, Linux, macOS, iPadOS & ChromeOS)</li>
-        <li>Check for possible bugs in Bluetooth drivers from vendors like Intel, Realtek, Broadcom, etc.,</li>
-        <li>Use Ellisys Bluetooth Explorer and HCI logs for debugging</li>
-    </ul>
-    <br><b> Maintainance activities</b>
-    <ul>
-        <li>Tool development for exploration of <a href="https://www.usb.org/sites/default/files/hut1_22.pdf">HID Usage Tables</a> with different OS (Windows, Linux macOS, iPadOS & ChromeOS)</li>
-        <li>Automation setup for testing stability of keyboard/mice BLE connection in ChromeOS</li>
-        <li>Bug fixes & improvements in wireless keyboard/mice firmware</li>
-    </ul>
-    </ul>
-</p>
-</li>
-</ul>
-
-<h3><a name="RBEI">Robert Bosch Engineering and Business Solutions Private Ltd., Coimbatore</a></h3>
-
-<ul>
-<li>
-<b>Technical support engineer</b><br>
-December 2020 to June 2021
-
-<p>
-    Project : <b>Greenhills, MinGW, LLVM compiler technical support</b>
-    <ul>
-        <li>Assist developers on issues with compiler flags, build system, linker flags & linker scripts</li>
-        <li>Prepare custom compiler toolchain package based on automotive project requirements</li>
-    </ul>
-</p>
-</li>
-<li>
-<b>Embedded Software Developer</b><br>
-January 2018 to November 2020
-    <p>Project : <b>Application Board 2.0/3.0, Bosch Sensortec SDK (COINES) , etc.,</b></p>
-    <p>Did everything possible to make Bosch sensors easily accessible and usable by all !! 😃<br>
-    Worked at the HQ (<b>Bosch Sensortec GmbH, Reutlingen, Germany</b>) for 6 months.</p>
-    <p>Bosch sensors are feature rich and fairly complex. Using them requires carefully reading the 100-150 page datasheet. This is a challenge for sales and marketing to promote and sell Bosch sensors. Goal is to have an easy to use evaluation kit for Bosch sensors which is usable even by non-technical people. <b>Bosch Sensortec SDK (COINES)</b> and <b>Application Board 3.0</b> were the two projects I worked on with a small team of 4 people to achieve this larger organization goal.</p>
-    <p><b> Bosch Sensortec SDK (COINES)</b></p>
-
-    <p><a href="https://www.bosch-sensortec.com/software-tools/tools/coines"> Bosch Sensortec SDK a.k.a COINES</a> has everything needed to play and evaluate Bosch sensors. COINES works with the Bosch Sensortec’s official Application Board and sensor shuttle boards.</p>
-<ul>
-    <li>Ported COINES to Application Board 2.0 & 3.0</li>
-    <li>Tools and libraries</li>
-        <ul>
-        <li><b><a href="https://github.com/BoschSensortec/App20-Recovery-Mac/tree/master/app20-flash">app20-flash</a></b> - Command line tool for flashing APP2.0 Board</li>
-        <li><b><a href="https://pypi.org/project/coinespy/"> coinespy</a></b> - Python library for accessing APP2.0 and APP3.0 board</li>
-        </ul>
-    <li>Added Easy Bluetooth feature in COINES for use with APP3.0 Board (Using standard POSIX C functions like <b>fprintf</b>, etc.,) </li>
-    <li>Latest version of COINES with the above tools can be found in this <a href="https://www.bosch-sensortec.com/software-tools/tools/coines">link</a></li>
-    </ul>
-
-    <p><b> Application Board 3.0</b></p>
-    <a href="https://www.bosch-sensortec.com/software-tools/tools/application-board-3-0/">Application Board 3.0</a> is an open source, user friendly and compact development board tailored for evaluating <a href="https://www.bosch-sensortec.com/products/">sensors from Bosch Sensortec GmbH</a><br>.
-    <ul>
-    <li>Developed <a href="https://github.com/jabezwinston/COINES/tree/master/coines_api/mcu_app30/usb_dfu_bootloader">USB/BLE DFU Bootloader</a> compatible with <a href="http://dfu-util.sourceforge.net/">dfu-util</a></li>
-    <li>Developed minimal <a href="https://github.com/jabezwinston/COINES/tree/master/coines_api/mcu_app30/usb_mtp">USB MTP stack</a> from scratch and integrated with <a href="https://github.com/bnahill/FLogFS">FlogFS</a> ( A NAND Flash Filesystem )</li>
-    <li>Command line tools for Application Board 3.0</li>
-    <ul>
-        <li><b>app30-ble-dfu.py</b> - Mentored interns to write this tool for BLE FOTA</li>
-        <li><b>ble-nus-term.py</b> - Terminal program for use with Easy Bluetooth and many other command-line tools !</li>
-    </ul>
-    <li>Extensive work in making APP3.0 Board compatible with existing open source software and technologies like WebUSB, WebBluetooth, etc., </li>
-    <li>Application Board 3.0 is now available for sale in the below websites !😃
-    <ul>
-        <li><a href="https://www.mouser.in/ProductDetail/Bosch-Sensortec/Application-Board-30?qs=QNEnbhJQKva38VDiVm63cA%3D%3D">Mouser Electronics</li>
-        <li><a href="https://www.digikey.in/en/products/detail/bosch-sensortec/application-board-3-0/14617532">Digi-key Electronics</a></li>
-    </ul>
-    </ul>
-
-    <p><b> Sensor API development and example code </b></p>
-    <ul>
-        <li><a href="https://github.com/BoschSensortec/BMI08x-Sensor-API">BMI08x</a></li>
-        <li><a href="https://github.com/BoschSensortec/BMI090L-Sensor-API">BMI090L</a></li>
-    </ul>
-
-<br>
-<b>Voluntary activities</b>- <a href="https://community.bosch-sensortec.com/t5/user/viewprofilepage/user-id/1560">Answering queries in Bosch Sensortec Community</a>
-<br>
-<br>
-<b>Technologies/Tools</b> – ARM GCC, GNU Make, GNU Debugger, USB, BLE, libusb, Shell/Batch scripting , Git, dpkg, Qt5, Eclipse, Inno setup
-</li></ul>
-
-<ul>
-<li>
-<b>Software Engineer</b><br>
-<b>August 2017 to December 2017 - Blockchain PoC topics ( Technical support )</b>
-
-<ul>
-    <li>Technical support for team on Linux</li>
-    <li>In depth technical support for Virtualization and Networking</li>
-    <li>Scripting and Deployment of the Blockchain applications</li>
-</ul>
-    <p><b>Technologies/Tools</b> - Apache, HTTP(S), PHP, Bash, Python, VirtualBox, IP Networking, Docker, Git, SSH, AWS, Azure</p>
-</li>
-
-    <li>
-<b>Intern</b><br>
-        <b>Jan 2017 to May 2017 - Bosch Connected Devices and Solutions</b>
-
-<ul>
-    <li>Developed a virtual I2C slave device using Atmel SAM controller partially emulating acceleration sensor BMA280 </li>
-    <li>Developed a Python script which communicates acceleration sample values with virtual I2C slave faking acceleration sensor data sent to the I2C master </li>
-</ul>
-        <p><b>Technologies/Tools</b> - ARM GCC, GDB, Python, Eclipse, Arduino IDE, Arduino Internals, Subversion, BLE</p>
-</ul>
-
-<h2>Education</h2>
 <style>
 table {
   border-collapse: collapse;
@@ -171,59 +16,314 @@ td, th {
   padding: 8px;
 }
 </style>
+</head>
+
+<body>
+
+<h1>Jabez Winston</h1>
+<a href="mailto:jabezwinston@gmail.com"><tt>jabezwinston@gmail.com</tt></a><br>
+<a href="https://www.linkedin.com/in/jabezwinston/"><tt>linkedin.com/in/jabezwinston/</tt></a><br>
+<a href="https://www.quora.com/profile/Jabez-Winston"><tt>quora.com/profile/Jabez-Winston</tt></a><br>
+<a href="https://github.com/jabezwinston"><tt>github.com/jabezwinston</tt></a><br>
+
+<h2>Summary</h2>
+<ul>
+    <li>Strong practical knowledge of <b>embedded software, networking, operating systems, toolchains, build systems and version control</b>.</li>
+    <li>Understand how <b>assembly, C and compilers</b> relate to <b>microprocessor and microcontroller architectures</b>.</li>
+    <li>Build &amp; verify complex systems end to end with <b>AI coding agents</b>: compiler ports, Bluetooth link controllers &amp; emulators.</li>
+    <li>Teach computer science to Classes 3 to 5 at Zion School.</li>
+</ul>
+
+<h2 id="experience">Experience</h2>
+
+<h3 id="freelance">Freelance Software Developer &amp; Primary School Teacher (part-time)</h3>
+
+<ul>
+<li>
+<b>Computer Science Teacher (part-time), Zion School</b><br>
+July 2024 to present
+    <p>Teach computer hardware &amp; software through hands-on lessons.</p>
+    <ul>
+        <li><b>Computer Science textbook for Classes 3, 4 &amp; 5</b> (Jun 2025 - Jul 2026)
+            <ul>
+                <li>LaTeX textbook on hardware, software, Windows, Paint, Logo, word processing, spreadsheets, HTML, the Internet and Python</li>
+            </ul>
+        </li>
+        <li><b>Logo language extension for VS Code</b> (Jan 2026 - Jun 2026)
+            <ul>
+                <li>Logo interpreter with live turtle graphics, code completion and a step debugger</li>
+                <li>Published on <a href="https://marketplace.visualstudio.com/items?itemName=zion-school.logo-lang">VS Code Marketplace</a> and <a href="https://github.com/zion-school/vscode-logo-lang">GitHub</a></li>
+            </ul>
+        </li>
+        <li><b>School intranet software</b> (Mar 2025 - present)
+            <ul>
+                <li><a href="https://github.com/zion-school/ExamHall">Zion School ExamHall</a> - Migrated from Moodle to custom solution for conducting Exams and tests</li>
+                <li><a href="https://github.com/zion-school/KidsBank">KidsBank</a>, <a href="https://github.com/zion-school/Email">Email</a>, <a href="https://github.com/zion-school/PrintShop">PrintShop</a> and <a href="https://github.com/zion-school/GiftShop">GiftShop</a></li>
+            </ul>
+        </li>
+    </ul>
+</li>
+<li>
+<br>
+<b>Embedded Software Developer (open source, freelance)</b><br>
+July 2024 to present
+    <p></p>
+    <ul>
+        <li><b>PSU front panel firmware</b> (Oct 2025 - Jan 2026)
+            <ul>
+                <li>STM32 power-supply front-panel firmware: 192x64 graphic LCD, rotary encoder, PCA9539 keypad and I<sup>2</sup>C slave register interface to the PSU controller</li>
+            </ul>
+        </li>
+        <li><b><a href="https://bluetooth-tester.com/">bluetooth-tester.com</a></b> (Jun 2026)
+            <ul>
+                <li>JavaScript BLE host stack controlling hardware via raw HCI over Web Serial: advertising, GATT server, SMP pairing and HID emulation. <a href="https://github.com/jabezwinston/bluetooth-tester.com">GitHub</a></li>
+            </ul>
+        </li>
+        <li><b><a href="https://github.com/jabezwinston/vscode-wap-toolkit">WAP Toolkit for VS Code</a></b> (Mar 2026 - present)
+            <ul>
+                <li>Modern replacement for Nokia Mobile Internet Toolkit</li>
+                <li>WML/WMLScript editing, preview, debugger, WBXML compiler, WAP server and browser</li>
+                <li>Also this led to the development of <a href="https://play.google.com/store/apps/details?id=io.github.jabezwinston.wapbrowser" target="_blank" rel="noopener noreferrer">WAP Browser for Android</a></li>
+                <li>VS Code Marketplace: <a href="https://marketplace.visualstudio.com/items?itemName=jabezwinston.wap-toolkit">WAP Toolkit</a></li>
+            </ul>
+        </li>
+        <li><b><a href="https://github.com/jabezwinston/MicroWAP-browser">WAP Browser for microcontrollers</a></b> (Mar 2026 - present)
+            <ul>
+                <li>Renders WML and runs WMLScript for early-2000s mobile websites</li>
+                <li>Memory: 100 kB flash, &lt; 30 kB RAM, &lt; 3 kB stack, no heap</li>
+                <li>Video: <a href="https://www.youtube.com/watch?v=v3uv-EPKvdo" target="_blank" rel="noopener noreferrer">WAP Browser Demo</a></li>
+                <li>Featured on Adafruit's blog: <a href="https://blog.adafruit.com/2026/06/19/micro-wap-browser-for-microcontrollers/">Micro WAP Browser for Microcontrollers</a></li>
+            </ul>
+        </li>
+        <li><b>USB/IP C and Python libraries; microcontroller client</b> (Jun 2026 - Aug 2026)
+            <ul>
+                <li>User-space virtual USB devices and libusb-style host drivers over USB/IP for test automation and hardware emulation</li>
+                <li>GitHub: <a href="https://github.com/jabezwinston/usbip-c">usbip-c</a>, <a href="https://github.com/jabezwinston/usbip-python">usbip-python</a>, <a href="https://github.com/jabezwinston/USBIP-for-uC">Hardware USBIP client firmware</a></li>
+                <li>PyPI: <a href="https://pypi.org/project/usbip/">pip install usbip</a></li>
+            </ul>
+        </li>
+        <li><b><a href="https://jabezwinston.github.io/Web-IrDA/">Web-IrDA</a></b> (hobby project, May 2026 - Oct 2026)
+            <ul>
+                <li>Full JavaScript IrDA stack (IrLAP to OBEX) over Web Serial/WebUSB</li>
+                <li>Reads and writes contacts, SMS and calendars on older infrared phones</li>
+                <li><a href="https://www.youtube.com/watch?v=47v_5aH2dCg" target="_blank" rel="noopener noreferrer">YouTube</a>, <a href="https://github.com/jabezwinston/Web-IrDA">GitHub</a></li>
+            </ul>
+        </li>
+    </ul>
+</li>
+<li>
+<br>
+<b>Independent AI Capabilities Explorer</b><br>
+November 2025 to present
+    <p>Use AI agents to tackle previously out-of-reach projects.</p>
+    <ul>
+        <li><b>Compiler porting</b> (Apr 2026 - Oct 2026)
+            <ul>
+                <li>Ported GCC 15 with C++ support to Telink TC32 (vendor offers GCC 4.5.1)</li>
+                <li>Verified with the GCC test suite</li>
+            </ul>
+        </li>
+        <li><b>Open-source wireless stack (Bluetooth and Wi-Fi)</b> (May 2026 - present, unpublished)
+            <ul>
+                <li>Retargetable BLE &amp; BR/EDR link layer for ESP32, ESP32-C3, ESP32-C6, nRF52, BK3296, WCH58x and TLSR8 controllers</li>
+                <li>Developed without a sniffer or expensive hardware</li>
+            </ul>
+        </li>
+        <li><b>RF simulator for wireless microcontrollers</b> (Sep 2026 - present, unpublished)
+            <ul>
+                <li>Goal: cycle-accurate RF simulation for BR/EDR, Wi-Fi and BLE</li>
+                <li>Targets: ESP32, ESP8266, nRF52</li>
+            </ul>
+        </li>
+        <li><b>Reverse engineering undocumented instruction sets</b> (Aug 2026 - present)
+            <ul>
+                <li>Fully decoded the InvenSense DMP instruction set using statistical analysis and probe scripts
+                <ul>
+                    <li><a href="https://jabezwinston.github.io/Reverse-Engineering-InvensenseDMP">InvenSense DMP Instruction Set</a></li>
+                    <li><a href="https://www.linkedin.com/pulse/invensense-dmp-reverse-engineering-undocumented-set-jabez-winston-5lcvc/">Reverse-engineering article</a></li>
+                </ul>
+                </li>
+                <li>Identified the BK3296 core as BA22/BA2 and built flashing tools without the vendor SDK</li>
+            </ul>
+        </li>
+    </ul>
+</li>
+</ul>
+
+<h3 id="logitech">Logitech Engineering and Designs India Private Ltd., Chennai</h3>
+
+<ul>
+<li>
+<b>Firmware Engineer II</b><br>
+July 2021 to July 2024
+    <p><b>Computer Peripherals &amp; Gaming</b> (keyboards &amp; mice)</p>
+    <ul>
+        <li><b>Telink BLE mouse firmware</b>
+            <ul>
+                <li>Developed initial mouse firmware with the <a href="https://github.com/telink-semi/tc_ble_simple_sdk">Telink B80 BLE SDK</a>
+                    <ul>
+                        <li>Added Logitech-specific BLE services &amp; characteristics</li>
+                        <li>Updated the HID report descriptor</li>
+                    </ul>
+                </li>
+                <li>Migrated the Eclipse C project to Make</li>
+                <li>Added Logitech Bolt dongle support</li>
+                <li>Created a mock Telink SDK for PC-based firmware debugging &amp; testing
+                    <ul>
+                        <li>Used BLE HCI commands and file-backed flash to store bonding data</li>
+                    </ul>
+                </li>
+                <li>Added HCI logging without a hardware sniffer</li>
+                <li>Automated builds and tests with GitHub Actions and <a href="https://github.com/google/bumble">Bumble</a></li>
+            </ul>
+        </li>
+        <li><b>Bluetooth Taskforce</b>
+            <ul>
+                <li>Investigated Bluetooth firmware bugs in keyboards and mice</li>
+                <li>Tested compatibility with Windows, Linux, macOS, iPadOS &amp; ChromeOS</li>
+                <li>Investigated Bluetooth driver bugs from Intel, Realtek, Broadcom and other vendors</li>
+                <li>Debugged with Ellisys Bluetooth Explorer and HCI logs</li>
+            </ul>
+        </li>
+        <li><b>Maintenance</b>
+            <ul>
+                <li>Built tools to explore <a href="https://www.usb.org/sites/default/files/hut1_22.pdf">HID Usage Tables</a> on Windows, Linux, macOS, iPadOS &amp; ChromeOS</li>
+                <li>Automated keyboard and mouse BLE connection stability tests on ChromeOS</li>
+                <li>Fixed bugs &amp; improved wireless keyboard and mouse firmware</li>
+            </ul>
+        </li>
+    </ul>
+</li>
+</ul>
+
+<h3 id="rbei">Robert Bosch Engineering and Business Solutions Private Ltd., Coimbatore</h3>
+
+<ul>
+<li>
+<b>Technical Support Engineer</b><br>
+December 2020 to June 2021
+
+    <p><b>Green Hills, MinGW and LLVM compiler support</b></p>
+    <ul>
+        <li>Helped developers with compiler flags, build systems, linker flags &amp; linker scripts</li>
+        <li>Packaged custom compiler toolchains for automotive projects</li>
+    </ul>
+</li>
+<li>
+<br>
+<b>Embedded Software Developer</b><br>
+January 2018 to November 2020
+    <p><b>Application Board 2.0/3.0 and Bosch Sensortec SDK (COINES)</b></p>
+    <p>Worked at <b>Bosch Sensortec headquarters in Reutlingen, Germany</b>, for six months.</p>
+    <p>Worked in a four-person team on <b>COINES</b> and <b>Application Board 3.0</b> to simplify sensor evaluation for non-technical users.</p>
+    <p><b>Bosch Sensortec SDK (COINES)</b></p>
+
+    <p><a href="https://www.bosch-sensortec.com/software-tools/tools/coines">COINES</a> supports sensor evaluation with Bosch Sensortec Application Boards and sensor shuttle boards.</p>
+<ul>
+    <li>Ported COINES to Application Boards 2.0 &amp; 3.0</li>
+    <li>Tools and libraries
+        <ul>
+        <li><b><a href="https://github.com/BoschSensortec/App20-Recovery-Mac/tree/master/app20-flash">app20-flash</a></b> - CLI tool to flash APP2.0</li>
+        <li><b><a href="https://pypi.org/project/coinespy/">coinespy</a></b> - Python library for APP2.0 and APP3.0</li>
+        </ul>
+    </li>
+    <li>Added Easy Bluetooth for APP3.0 using standard POSIX C functions such as <b>fprintf</b></li>
+    <li><a href="https://www.bosch-sensortec.com/software-tools/tools/coines">Latest COINES release and tools</a></li>
+    </ul>
+
+    <p><b>Application Board 3.0</b></p>
+    <p><a href="https://www.bosch-sensortec.com/software-tools/tools/application-board-3-0/">Application Board 3.0</a> is a compact, open-source board for evaluating <a href="https://www.bosch-sensortec.com/products/">Bosch Sensortec sensors</a>.</p>
+    <ul>
+    <li>Developed a <a href="https://github.com/jabezwinston/COINES/tree/master/coines_api/mcu_app30/usb_dfu_bootloader">USB/BLE DFU bootloader</a> compatible with <a href="http://dfu-util.sourceforge.net/">dfu-util</a></li>
+    <li>Built a minimal <a href="https://github.com/jabezwinston/COINES/tree/master/coines_api/mcu_app30/usb_mtp">USB MTP stack</a> from scratch and integrated <a href="https://github.com/bnahill/FLogFS">FLogFS</a>, a NAND flash filesystem</li>
+    <li>Command-line tools
+    <ul>
+        <li><b>app30-ble-dfu.py</b> - Mentored interns developing a BLE FOTA tool</li>
+        <li><b>ble-nus-term.py</b> - Terminal for Easy Bluetooth and other CLI tools</li>
+    </ul>
+    </li>
+    <li>Made APP3.0 compatible with open-source software, WebUSB and Web Bluetooth</li>
+    <li>Available from:
+    <ul>
+        <li><a href="https://www.mouser.in/ProductDetail/Bosch-Sensortec/Application-Board-30?qs=QNEnbhJQKva38VDiVm63cA%3D%3D">Mouser Electronics</a></li>
+        <li><a href="https://www.digikey.in/en/products/detail/bosch-sensortec/application-board-3-0/14617532">DigiKey Electronics</a></li>
+    </ul>
+    </li>
+    </ul>
+
+    <p><b>Sensor APIs and examples</b></p>
+    <ul>
+        <li><a href="https://github.com/BoschSensortec/BMI08x-Sensor-API">BMI08x</a></li>
+        <li><a href="https://github.com/BoschSensortec/BMI090L-Sensor-API">BMI090L</a></li>
+    </ul>
+
+<br>
+<b>Volunteering</b> - <a href="https://community.bosch-sensortec.com/member/cEda9USZxi">Answered Bosch Sensortec Community questions</a>
+<br>
+<br>
+<b>Technologies/tools</b> - ARM GCC, GNU Make, GDB, USB, BLE, libusb, shell/batch scripting, Git, dpkg, Qt5, Eclipse, Inno Setup
+</li></ul>
+
+<ul>
+<li>
+<b>Software Engineer</b><br>
+<b>August 2017 to December 2017 - Blockchain PoC support</b>
+
+<ul>
+    <li>Supported Linux, virtualization and networking</li>
+    <li>Scripted and deployed blockchain applications</li>
+</ul>
+    <p><b>Technologies/tools</b> - Apache, HTTP(S), PHP, Bash, Python, VirtualBox, IP networking, Docker, Git, SSH, AWS, Azure</p>
+</li>
+
+    <li>
+<b>Intern</b><br>
+        <b>Jan 2017 to May 2017 - Bosch Connected Devices and Solutions</b>
+
+<ul>
+    <li>Built a virtual I<sup>2</sup>C slave on Atmel SAM, partially emulating a BMA280 accelerometer</li>
+    <li>Wrote a Python script to supply simulated acceleration samples to the I<sup>2</sup>C master through the virtual sensor</li>
+</ul>
+        <p><b>Technologies/tools</b> - ARM GCC, GDB, Python, Eclipse, Arduino IDE, Arduino internals, Subversion, BLE</p>
+</li>
+</ul>
+
+<h2>Education</h2>
 <table>
-  <tr>
-    <th>Year of Passing</th>
-    <th>Institution</th>
-    <th>Qualification</th>
-    <th>Percentage/CGPA</th>
-  </tr>
-  <tr>
-    <td><b>2017</b></td>
-    <td>PSG College of Technology</td>
-    <td>M.E Embedded & Real-Time Systems</td>
-    <td>8.49</td>
-  </tr>
-  <tr>
-    <td><b>2015</b></td>
-    <td>Sri Ramakrishna Institute of Technology</td>
-    <td>B.E Electrical & Electronics Engineering</td>
-    <td>8.02</td>
-  </tr>
+  <thead>
+    <tr>
+      <th>Graduated</th>
+      <th>Institution</th>
+      <th>Qualification</th>
+      <th>Percentage/CGPA</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>2017</b></td>
+      <td>PSG College of Technology</td>
+      <td>M.E. Embedded &amp; Real-Time Systems</td>
+      <td>8.49</td>
+    </tr>
+    <tr>
+      <td><b>2015</b></td>
+      <td>Sri Ramakrishna Institute of Technology</td>
+      <td>B.E. Electrical &amp; Electronics Engineering</td>
+      <td>8.02</td>
+    </tr>
+  </tbody>
 </table>
 
-<h2>Embedded Software and Hardware knowledge</h2>
-
-<ul>
-    <li><b>Compilers</b> - GCC Toolchain (x86_64,ARM,AVR and MSP430 ports) and other proprietary toolchains like armcc, GreenHills </li>
-    <li><b>Debugging tools</b> - GDB, PDB, Segger J-Link, ST-LINK/V2</li>
-    <li><b>Build systems</b> - GNU make (advanced user), CMake</li>
-    <li><b>Microcontrollers</b> - STM32, Tiva C, Atmel SAM, Nordic nRF52, EFM32, 8051, Atmel AVR, TI MSP430, Microchip PIC</li>
-    <li><b>IDEs</b> - Eclipse based IDEs, Keil μVision, Visual Studio, Atmel Studio, PyCharm, MPLABX, Arduino IDE</li>
-    <li><b>RTOS</b> - μC/OS-II , FreeRTOS</li>
-</ul>
-
-<h2>Computer Literacy</h2>
-
-<ul>
-    <li><b>Operating systems</b> - Microsoft Windows, Debian Linux and many other Linux distros. (<b>Linux user for the past 11 years</b>)</li>
-    <li><b>Virtualization</b> - QEMU, Oracle VM VirtualBox, VMware Workstation, Virtual PC.</li>
-    <li><b>Networking</b> - Port forwarding, NAT, IPv4, IPv6, UDP, TCP, DHCP, DNS</li>
-    <li><b>Dual-booting & Multi-booting</b> - Configuring OS bootloaders GRUB4DOS, syslinux, bootmgr, ntldr to multiboot Windows and Linux distributions.</li>
-    <li><b>Command line</b> - Windows command prompt, Linux terminal</li>
-    <li><b>Version control</b> - Git (<b>Advanced user</b>), SVN</li>
-</ul>
-
-
-<h2>Other personal details</h2>
+<h2>Personal details</h2>
 <table>
+  <tbody>
     <tr>
         <td><b>Date of Birth</b></td>
         <td>30 March 1993</td>
     </tr>
     <tr>
-        <td><b>Languages known</b> </td>
-        <td> English, Tamil (Read, Write, Speak) <br></td>
+        <td><b>Languages</b></td>
+        <td>English, Tamil (reading, writing, speaking)</td>
     </tr>
     <tr>
         <td><b>Nationality</b></td>
@@ -231,11 +331,13 @@ td, th {
     </tr>
     <tr>
         <td><b>GPG Key</b></td>
-        <td><a href="http://keys.gnupg.net/pks/lookup?op=get&search=0xA5E7E810CA679C21">4702 BA69 863D 23A0 2137 383A A5E7 E810 CA67 9C21</a></td>
+        <td><a href="https://keys.openpgp.org/search?q=4702BA69863D23A02137383AA5E7E810CA679C21">4702 BA69 863D 23A0 2137 383A A5E7 E810 CA67 9C21</a></td>
     </tr>
     <tr>
         <td><b>Marital status</b></td>
         <td>Married</td>
     </tr>
+  </tbody>
 </table>
+</body>
 </html>
